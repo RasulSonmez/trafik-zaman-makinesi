@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Traffic Time Machine</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../icon.png">
+</head>
+<body>
+<div class="wrap">
+<header><img src="../../icon.png" alt=""><span class="name">Traffic Time Machine</span><a class="lang" href="../../gizlilik/">Türkçe</a></header>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 18 December 2026</p>
+<p>Traffic Time Machine (“the app”) shows current and past Istanbul traffic, works out when it is better to leave, and lets drivers talk to each other by voice. This page explains what data is processed and how long it is kept.</p>
+<div class="card"><strong>The short version:</strong> No account, name, email or phone number. No ads, no ad tracking and no third-party analytics. Your location reaches our server only when you use a feature that needs it, and only for that feature. Voice reports are deleted after 30 minutes; voice rooms are never recorded.</div>
+
+<h2>1. Anonymous device identity</h2>
+<p>On first launch our server creates a random device ID, an access token and a random nickname such as “calm gull”. They are stored only on your device and are used to tell users apart in voice rooms, voice reports and abuse protection. They are not linked to your real identity.</p>
+
+<h2>2. Location</h2>
+<ul>
+<li><strong>On your device:</strong> used to centre the map and to point you to the large-button safe mode while you are moving (based on your speed). This is not sent to our server.</li>
+<li><strong>Opening a voice room:</strong> the room's location is sent so it can be shown on the map. It is deleted at most 30 days after the room ends.</li>
+<li><strong>Sending a voice report:</strong> the report's position is sent and deleted with the report (see below).</li>
+<li><strong>Departure comparison:</strong> the start and destination you pick are sent to our server, which passes them to the open-source OSRM routing service (router.project-osrm.org) to find the route. The route is cached in memory for up to 7 days and never written to a database. Saved routes and reminders stay on your device.</li>
+</ul>
+<p>The app works without location permission; the map then opens on central Istanbul.</p>
+
+<h2>3. Microphone and audio</h2>
+<ul>
+<li><strong>Voice rooms:</strong> when you are a speaker, your voice is streamed live to the people in the room (LiveKit, on our own server). Nothing is recorded or stored.</li>
+<li><strong>Voice road reports:</strong> your short clip is uploaded and played to nearby users for 30 minutes. The audio file is deleted when it expires; the report record (topic, position, length) is fully deleted a day later.</li>
+</ul>
+
+<h2>4. Community safety</h2>
+<p>Reports you file against a user or a clip are kept with the anonymous device IDs for 90 days. Devices that receive many reports may be muted for a while.</p>
+
+<h2>5. Traffic data</h2>
+<p>Traffic levels come from Istanbul Metropolitan Municipality's public traffic data, not from your device.</p>
+
+<h2>6. Server logs</h2>
+<p>Our servers may keep standard technical logs such as IP address and request time to find errors and abuse. They are not used for advertising or profiling and are not shared.</p>
+
+<h2>7. Sharing</h2>
+<p>We do not sell data or share it for advertising. No third-party service is used other than the routing service named above.</p>
+
+<h2>8. Children</h2>
+<p>The app is not directed at children under 13.</p>
+
+<h2>9. Your rights and contact</h2>
+<p>To use your rights under GDPR or Turkish KVKK, or to ask for deletion, write to <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>. Deleting the app also deletes the identity and saved routes on your device.</p>
+<p>If this policy changes, the current version will be published on this page.</p>
+<footer>© 2026 Rasul Sönmez · <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a></footer>
+</div>
+</body>
+</html>

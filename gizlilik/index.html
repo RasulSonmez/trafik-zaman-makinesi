@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Trafik Zaman Makinesi</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.png">
+</head>
+<body>
+<div class="wrap">
+<header><img src="../icon.png" alt=""><span class="name">Trafik Zaman Makinesi</span><a class="lang" href="../en/privacy/">English</a></header>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 18 Aralık 2026</p>
+<p>Trafik Zaman Makinesi (“uygulama”), İstanbul trafiğinin şu anki ve geçmişteki durumunu gösteren, ne zaman yola çıkmanın daha iyi olduğunu hesaplayan ve sürücülerin sesli olarak haberleşmesini sağlayan bir uygulamadır. Bu sayfa hangi verilerin işlendiğini ve ne kadar saklandığını açıklar.</p>
+<div class="card"><strong>Kısaca:</strong> Hesap, ad, e-posta ya da telefon numarası istemiyoruz. Reklam, reklam takibi ve üçüncü taraf analiz aracı yok. Konumun yalnızca bir özelliği kullandığında ve o özellik için sunucuya gider. Sesli bildirimler 30 dakika sonra silinir; sesli odalardaki konuşmalar kaydedilmez.</div>
+
+<h2>1. Anonim cihaz kimliği</h2>
+<p>Uygulama ilk açıldığında sunucumuz rastgele bir cihaz kimliği, bir erişim anahtarı ve “calm gull” gibi rastgele bir takma ad üretir. Bunlar yalnızca cihazında saklanır ve sesli odalarda, sesli bildirimlerde ve kötüye kullanım önlemlerinde seni diğer kullanıcılardan ayırmak için kullanılır. Gerçek kimliğinle bağlantılı değildir.</p>
+
+<h2>2. Konum</h2>
+<ul>
+<li><strong>Cihazda:</strong> Haritayı bulunduğun yere ortalamak ve hareket halindeyken (hızına bakarak) seni büyük düğmeli güvenli moda yönlendirmek için konumun cihazında kullanılır. Bu kullanım sunucuya gönderilmez.</li>
+<li><strong>Sesli oda açarken:</strong> Odanın haritada gösterilmesi için oda konumu sunucuya gönderilir ve oda kapandıktan sonra en geç 30 gün içinde silinir.</li>
+<li><strong>Sesli bildirim gönderirken:</strong> Bildirimin haritadaki yeri sunucuya gönderilir ve bildirimle birlikte silinir (aşağıya bakın).</li>
+<li><strong>Yola çıkış karşılaştırması:</strong> Seçtiğin başlangıç ve varış noktaları rotayı hesaplamak için sunucuya gönderilir. Sunucumuz rotayı bulmak için bu noktaları açık kaynaklı OSRM rota servisine (router.project-osrm.org) iletir. Hesaplanan rota en fazla 7 gün geçici bellekte tutulur, veritabanına yazılmaz. Kaydettiğin rotalar ve hatırlatıcılar yalnızca cihazında saklanır.</li>
+</ul>
+<p>Konum izni vermeden de uygulamayı kullanabilirsin; bu durumda harita İstanbul merkezinde açılır.</p>
+
+<h2>3. Mikrofon ve ses</h2>
+<ul>
+<li><strong>Sesli odalar:</strong> Konuşmacı olduğunda sesin, odadaki diğer kişilere canlı olarak iletilir (LiveKit altyapısı, kendi sunucumuzda). Konuşmalar kaydedilmez ve saklanmaz.</li>
+<li><strong>Sesli yol bildirimleri:</strong> Kaydettiğin kısa ses kaydı sunucumuza yüklenir ve 30 dakika boyunca yakındaki kullanıcılara dinletilir. Ses dosyası süre dolunca silinir; bildirim kaydı (konu, konum, süre) bir gün sonra tamamen silinir.</li>
+</ul>
+
+<h2>4. Topluluk güvenliği</h2>
+<p>Bir kullanıcıyı ya da bildirimi şikâyet ettiğinde şikâyet, anonim cihaz kimlikleriyle birlikte 90 gün saklanır. Çok şikâyet alan cihazlar geçici olarak susturulabilir.</p>
+
+<h2>5. Trafik verisi</h2>
+<p>Haritada gösterilen trafik yoğunluğu İstanbul Büyükşehir Belediyesi'nin herkese açık trafik verisinden gelir. Bu veri senin cihazından toplanmaz.</p>
+
+<h2>6. Sunucu kayıtları</h2>
+<p>Sunucularımız, hataları ve kötüye kullanımı tespit etmek için IP adresi ve istek zamanı gibi standart teknik kayıtlar tutabilir. Bu kayıtlar reklam ya da profil çıkarmak için kullanılmaz ve kimseyle paylaşılmaz.</p>
+
+<h2>7. Paylaşım</h2>
+<p>Verileri satmıyoruz ve reklam amacıyla kimseyle paylaşmıyoruz. Yukarıda adı geçen rota servisi dışında üçüncü taraf hizmet kullanılmaz.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir.</p>
+
+<h2>9. Hakların ve iletişim</h2>
+<p>KVKK ve GDPR kapsamındaki hakların için ya da verilerinin silinmesini istemek için <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a> adresine yazabilirsin. Uygulamayı silmek cihazındaki kimliği ve kayıtlı rotaları da siler.</p>
+<p>Bu politika değişirse güncel hali bu sayfada yayınlanır.</p>
+<footer>© 2026 Rasul Sönmez · <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a></footer>
+</div>
+</body>
+</html>
