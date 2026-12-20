@@ -11,46 +11,60 @@
 <div class="wrap">
 <header><img src="../../icon.png" alt=""><span class="name">Traffic Time Machine</span><a class="lang" href="../../gizlilik/">Türkçe</a></header>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 18 December 2026</p>
-<p>Traffic Time Machine (“the app”) shows current and past Istanbul traffic, works out when it is better to leave, and lets drivers talk to each other by voice. This page explains what data is processed and how long it is kept.</p>
-<div class="card"><strong>The short version:</strong> No account, name, email or phone number. No ads, no ad tracking and no third-party analytics. Your location reaches our server only when you use a feature that needs it, and only for that feature. Voice reports are deleted after 30 minutes; voice rooms are never recorded.</div>
+<p class="meta">Last updated: 20 December 2026</p>
+<p>Traffic Time Machine (“the app”) shows current and past Istanbul traffic, works out when it is better to leave, and lets drivers talk to each other by voice. This page is our privacy notice under Turkey's Personal Data Protection Law (KVKK) and the GDPR: it explains what data is processed, who receives it and how long it is kept. Data controller: Rasul Sönmez (<a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>).</p>
+<div class="card"><strong>The short version:</strong> No account, name, email or phone number. No ads, no ad tracking and no third-party analytics. Your location reaches our server only when you use a feature that needs it, and only for that feature. Voice reports are deleted after 30 minutes; voice rooms are never recorded. For voice commands, only the transcribed text may go to an AI service.</div>
 
 <h2>1. Anonymous device identity</h2>
-<p>On first launch our server creates a random device ID, an access token and a random nickname such as “Silver Hedgehog 82”. They are stored only on your device and are used to tell users apart in voice rooms, voice reports and abuse protection. They are not linked to your real identity.</p>
+<p>On first launch our server creates a random device ID, an access token and a random nickname such as “Silver Hedgehog 82”. They are used to tell users apart in voice rooms, voice reports and abuse protection. They are not linked to your real identity.</p>
+<p><strong>Install verification:</strong> To keep out fake apps and bots, the app may prove with Apple App Attest or Google Play Integrity that it is a genuine install from the App Store or Google Play. No personal information is sent to Apple/Google for this; our server keeps only the result.</p>
 
 <h2>2. Location</h2>
 <ul>
-<li><strong>On your device:</strong> used to centre the map and to point you to the large-button safe mode while you are moving (based on your speed). This is not sent to our server.</li>
-<li><strong>Opening a voice room:</strong> the room's location is sent so it can be shown on the map. It is deleted at most 30 days after the room ends.</li>
-<li><strong>Sending a voice report:</strong> the report's position is sent and deleted with the report (see below).</li>
-<li><strong>Departure comparison:</strong> the start and destination you pick are sent to our server, which passes them to the open-source OSRM routing service (router.project-osrm.org) to find the route. The route is cached in memory for up to 7 days and never written to a database. Saved routes and reminders stay on your device.</li>
+<li><strong>On your device:</strong> Your location is used on the device to centre the map on you and, while you are moving (judged by your speed), to switch to the large-button safe mode. This use is not sent to our server.</li>
+<li><strong>Opening a voice room:</strong> The room's location is sent to our server so the room can be shown on the map, and is deleted within 30 days after the room closes.</li>
+<li><strong>Sending a voice report:</strong> The report's position on the map is sent to our server and deleted with the report (see below).</li>
+<li><strong>Departure comparison:</strong> The start and destination you pick are sent to our server to work out the route. Routes are computed by open-source OSRM running on our own server; the points are not sent to any other company. A computed route is kept in temporary memory for at most 7 days and is never written to the database. To show the district name of a point you pick, the point is sent to our server and not written to the database. Saved routes and reminders are stored only on your device.</li>
 </ul>
-<p>The app works without location permission; the map then opens on central Istanbul.</p>
+<p>You can use the app without location permission; the map then opens on central Istanbul.</p>
 
-<h2>3. Microphone and audio</h2>
+<h2>3. Microphone and voice</h2>
 <ul>
-<li><strong>Voice rooms:</strong> when you are a speaker, your voice is streamed live to the people in the room (LiveKit, on our own server). Nothing is recorded or stored.</li>
-<li><strong>Voice road reports:</strong> your short clip is uploaded and played to nearby users for 30 minutes. The audio file is deleted when it expires; the report record (topic, position, length) is fully deleted a day later.</li>
+<li><strong>Voice rooms:</strong> When you are a speaker, your voice is streamed live to the others in the room (LiveKit, on our own server). Conversations are not recorded or stored.</li>
+<li><strong>Voice road reports:</strong> Your short recording is uploaded to our server and played to nearby users for 30 minutes. The audio file is deleted when it expires; the report record (topic, location, duration) is removed entirely a day later.</li>
+<li><strong>Voice commands:</strong> When you press the microphone button, your phone's operating system turns your speech into text. Depending on the device this happens on the phone or on Apple/Google servers, under their privacy rules. The recording never reaches us; only the transcribed command text is sent to our server. We first try to understand it with our own rules. If they cannot, the text is sent to Anthropic's Claude AI service to work out what the command asks for. That request carries neither your device ID nor your location. Anthropic does not use this text to train its models and keeps it for a limited time under its own rules. We do not store command text; for the cost cap we keep only a daily count of calls per device, deleted after 90 days.</li>
 </ul>
 
-<h2>4. Community safety</h2>
-<p>Reports you file against a user or a clip are kept with the anonymous device IDs for 90 days. Devices that receive many reports may be muted for a while.</p>
+<h2>4. Notifications (push)</h2>
+<p>If you turn on notifications, your phone's notification token (Apple APNs or Google Firebase Cloud Messaging), the districts and notification types you choose and your language are stored on our server. Notifications are delivered through those services. The record is deleted when you turn notifications off or the token becomes invalid.</p>
 
-<h2>5. Traffic data</h2>
-<p>Traffic levels come from Istanbul Metropolitan Municipality's public traffic data, not from your device.</p>
+<h2>5. Community safety</h2>
+<p>When you report a user or a voice report, the report is kept for 90 days together with the anonymous device IDs involved. Devices that receive many reports may be muted for a while. You can use the same feature, or our email address, to report unlawful content.</p>
 
-<h2>6. Server logs</h2>
-<p>Our servers may keep standard technical logs such as IP address and request time to find errors and abuse. They are not used for advertising or profiling and are not shared.</p>
+<h2>6. Traffic and map data</h2>
+<p>Traffic density, incidents and the camera list come from the public traffic data of the Istanbul Metropolitan Municipality (İBB) Transportation Management Center. Weather comes from Open-Meteo. The base map is built with Protomaps from © OpenStreetMap contributors data (ODbL) and served from our own server. None of this is collected from your device. When you open a camera, your phone loads the picture directly from İBB's servers.</p>
 
-<h2>7. Sharing</h2>
-<p>We do not sell data or share it for advertising. No third-party service is used other than the routing service named above.</p>
+<h2>7. Server logs and security</h2>
+<p>Our servers keep standard technical logs such as IP address and request time for a short period, to find errors and abuse. To block excessive requests, IP addresses are used only in memory, in counters lasting a few minutes. These logs are not used for advertising or profiling and are not shared.</p>
 
-<h2>8. Children</h2>
+<h2>8. Service providers and transfers abroad</h2>
+<p>We do not sell data or share it for advertising. To run the service we use the following providers:</p>
+<ul>
+<li><strong>Hostinger:</strong> our server (database, audio files, voice rooms) is in Hostinger's data centre in France (EU).</li>
+<li><strong>Anthropic (USA):</strong> only voice command texts our rules could not understand (see 3).</li>
+<li><strong>Apple and Google (USA):</strong> notification delivery, install verification and, depending on your device, speech recognition.</li>
+</ul>
+<p>These transfers are made only as far as needed to provide the service, in line with Article 9 of the KVKK. You can use the rest of the app without voice commands and notifications.</p>
+
+<h2>9. Legal basis</h2>
+<p>Your data is processed to provide the features you ask for (performance of a contract, KVKK Art. 5/2-c; GDPR Art. 6(1)(b)) and to keep the service secure (legitimate interests, KVKK Art. 5/2-f; GDPR Art. 6(1)(f)). You can withdraw location, microphone and notification permissions at any time in your phone's settings.</p>
+
+<h2>10. Children</h2>
 <p>The app is not directed at children under 13.</p>
 
-<h2>9. Your rights and contact</h2>
-<p>To use your rights under GDPR or Turkish KVKK, or to ask for deletion, write to <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>. Deleting the app also deletes the identity and saved routes on your device.</p>
-<p>If this policy changes, the current version will be published on this page.</p>
+<h2>11. Your rights and contact</h2>
+<p>To exercise your rights under Article 11 of the KVKK and the GDPR (access, correction, deletion, objection and so on) or to ask for your data to be deleted, write to <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>. Deleting the app also deletes the identity and saved routes on your device.</p>
+<p>If this policy changes, the current version is published on this page.</p>
 <footer>© 2026 Rasul Sönmez · <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a></footer>
 </div>
 </body>
