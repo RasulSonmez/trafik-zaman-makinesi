@@ -26,6 +26,7 @@
 <li><strong>Sending a voice report:</strong> The report's position on the map is sent to our server and deleted with the report (see below).</li>
 <li><strong>Departure comparison:</strong> The start and destination you pick are sent to our server to work out the route. Routes are computed by open-source OSRM running on our own server; the points are not sent to any other company. A computed route is kept in temporary memory for at most 7 days and is never written to the database. To show the district name of a point you pick, the point is sent to our server and not written to the database. Saved routes and reminders are stored only on your device.</li>
 <li><strong>Navigation:</strong> When you look for a route, when you leave the route, and every few minutes along the way to look for a faster road, your current position, your direction of travel and your destination are sent to our server. Our own server computes the route; the points are not sent to any other company, not stored and not written to server logs. The path you drive is not recorded. Places you searched for recently are kept only on your device.</li>
+<li><strong>Place search:</strong> The text you type and your approximate position (rounded to about 1 km, to put nearby results first) are sent to our server and not stored.</li>
 <li><strong>Location in the background:</strong> Used only while a trip you started is running, so spoken directions continue with the screen off or while you use another app. It stops when you end the trip.</li>
 </ul>
 <p>You can use the app without location permission; the map then opens on central Istanbul.</p>
@@ -34,7 +35,7 @@
 <ul>
 <li><strong>Voice rooms:</strong> When you are a speaker, your voice is streamed live to the others in the room (LiveKit, on our own server). Conversations are not recorded or stored.</li>
 <li><strong>Voice road reports:</strong> Your short recording is uploaded to our server and played to nearby users for 30 minutes. The audio file is deleted when it expires; the report record (topic, location, duration) is removed entirely a day later.</li>
-<li><strong>Voice commands:</strong> When you press the microphone button, your phone's operating system turns your speech into text. Depending on the device this happens on the phone or on Apple/Google servers, under their privacy rules. The recording never reaches us; only the transcribed command text is sent to our server. We first try to understand it with our own rules. If they cannot, the text is sent to Anthropic's Claude AI service to work out what the command asks for. That request carries neither your device ID nor your location. Anthropic does not use this text to train its models and keeps it for a limited time under its own rules. We do not store command text; for the cost cap we keep only a daily count of calls per device, deleted after 90 days.</li>
+<li><strong>Voice commands:</strong> When you press the microphone button, your phone's operating system turns your speech into text. Depending on the device this happens on the phone or on Apple/Google servers, under their privacy rules. The recording never reaches us; only the transcribed command text is sent to our server. We first try to understand it with our own rules. If they cannot, and you have allowed it, the text is sent to Anthropic's Claude AI service to work out what the command asks for. We ask for this permission before your first command and you can change it in Settings; without it no text goes to Anthropic. That request carries neither your device ID nor your location. Anthropic does not use this text to train its models and keeps it for a limited time under its own rules. We do not store command text; for the cost cap we keep only a daily count of calls per device, deleted after 90 days.</li>
 </ul>
 
 <h2>4. Notifications (push)</h2>
@@ -59,13 +60,13 @@
 <p>These transfers are made only as far as needed to provide the service, in line with Article 9 of the KVKK. You can use the rest of the app without voice commands and notifications.</p>
 
 <h2>9. Legal basis</h2>
-<p>Your data is processed to provide the features you ask for (performance of a contract, KVKK Art. 5/2-c; GDPR Art. 6(1)(b)) and to keep the service secure (legitimate interests, KVKK Art. 5/2-f; GDPR Art. 6(1)(f)). You can withdraw location, microphone and notification permissions at any time in your phone's settings.</p>
+<p>Your data is processed to provide the features you ask for (performance of a contract, KVKK Art. 5/2-c; GDPR Art. 6(1)(b)) to send voice command text to the AI service (your consent) and to keep the service secure (legitimate interests, KVKK Art. 5/2-f; GDPR Art. 6(1)(f)). You can withdraw location, microphone and notification permissions at any time in your phone's settings.</p>
 
 <h2>10. Children</h2>
 <p>The app is not directed at children under 13.</p>
 
 <h2>11. Your rights and contact</h2>
-<p>To exercise your rights under Article 11 of the KVKK and the GDPR (access, correction, deletion, objection and so on) or to ask for your data to be deleted, write to <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>. Deleting the app also deletes the identity and saved routes on your device.</p>
+<p>To exercise your rights under Article 11 of the KVKK and the GDPR (access, correction, deletion, objection and so on) or to ask for your data to be deleted, write to <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>. Deleting the app deletes your saved routes and settings; on iPhone the anonymous device ID may stay in the system keychain. If you want that deleted too, write to us with your nickname in the app.</p>
 <p>If this policy changes, the current version is published on this page.</p>
 <footer>© 2026 Rasul Sönmez · <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a></footer>
 </div>

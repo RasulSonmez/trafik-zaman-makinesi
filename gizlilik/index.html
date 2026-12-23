@@ -26,6 +26,7 @@
 <li><strong>Sesli bildirim gönderirken:</strong> Bildirimin haritadaki yeri sunucuya gönderilir ve bildirimle birlikte silinir (aşağıya bakın).</li>
 <li><strong>Yola çıkış karşılaştırması:</strong> Seçtiğin başlangıç ve varış noktaları rotayı hesaplamak için sunucuya gönderilir. Rota, kendi sunucumuzda çalışan açık kaynaklı OSRM ile hesaplanır; noktalar başka bir şirkete gönderilmez. Hesaplanan rota en fazla 7 gün geçici bellekte tutulur, veritabanına yazılmaz. Seçtiğin noktanın ilçe adını göstermek için nokta sunucuya gönderilir, veritabanına yazılmaz. Kaydettiğin rotalar ve hatırlatıcılar yalnızca cihazında saklanır.</li>
 <li><strong>Navigasyon:</strong> Rota ararken, rotadan çıktığında ve yol boyunca birkaç dakikada bir daha hızlı yol ararken o anki konumun, gidiş yönün ve varış noktan sunucumuza gönderilir. Rotayı yine kendi sunucumuz hesaplar; noktalar başka bir şirkete gönderilmez, saklanmaz ve sunucu kayıtlarına yazılmaz. Gittiğin yol kaydedilmez. Son aradığın yerler yalnızca cihazında tutulur.</li>
+<li><strong>Yer arama:</strong> Yazdığın arama metni ve yakındaki sonuçları öne almak için yaklaşık (1 km kadar yuvarlanmış) konumun sunucumuza gönderilir; saklanmaz.</li>
 <li><strong>Arka planda konum:</strong> Yalnızca sen bir yolculuk başlattığında ve o yolculuk sürerken, ekran kapalıyken ya da başka bir uygulamadayken de sesli tarif verebilmek için kullanılır. Yolculuğu bitirdiğinde durur.</li>
 </ul>
 <p>Konum izni vermeden de uygulamayı kullanabilirsin; bu durumda harita İstanbul merkezinde açılır.</p>
@@ -34,7 +35,7 @@
 <ul>
 <li><strong>Sesli odalar:</strong> Konuşmacı olduğunda sesin, odadaki diğer kişilere canlı olarak iletilir (LiveKit altyapısı, kendi sunucumuzda). Konuşmalar kaydedilmez ve saklanmaz.</li>
 <li><strong>Sesli yol bildirimleri:</strong> Kaydettiğin kısa ses kaydı sunucumuza yüklenir ve 30 dakika boyunca yakındaki kullanıcılara dinletilir. Ses dosyası süre dolunca silinir; bildirim kaydı (konu, konum, süre) bir gün sonra tamamen silinir.</li>
-<li><strong>Sesli komutlar:</strong> Mikrofon düğmesine bastığında konuşman, telefonunun işletim sisteminin konuşma tanıma özelliğiyle yazıya çevrilir. Bu işlem cihaza göre telefonda ya da Apple/Google sunucularında, onların gizlilik kurallarına göre yapılır. Ses kaydı bize gelmez; sunucumuza yalnızca yazıya dönmüş komut metni gider. Metni önce kendi kurallarımızla anlamaya çalışırız. Anlayamazsak metin, komutun ne istediğini bulmak için Anthropic'in Claude yapay zekâ servisine gönderilir. Bu istekte cihaz kimliğin ya da konumun yoktur. Anthropic bu metni model eğitiminde kullanmaz ve kendi kurallarına göre sınırlı bir süre saklar. Biz komut metnini saklamayız; yalnızca maliyet sınırı için cihaz başına günlük çağrı sayısını tutarız ve bu sayaç 90 gün sonra silinir.</li>
+<li><strong>Sesli komutlar:</strong> Mikrofon düğmesine bastığında konuşman, telefonunun işletim sisteminin konuşma tanıma özelliğiyle yazıya çevrilir. Bu işlem cihaza göre telefonda ya da Apple/Google sunucularında, onların gizlilik kurallarına göre yapılır. Ses kaydı bize gelmez; sunucumuza yalnızca yazıya dönmüş komut metni gider. Metni önce kendi kurallarımızla anlamaya çalışırız. Anlayamazsak ve sen izin verdiysen metin, komutun ne istediğini bulmak için Anthropic'in Claude yapay zekâ servisine gönderilir. Bu izin ilk komuttan önce sorulur ve Ayarlar'dan değiştirilebilir; izin vermezsen metin Anthropic'e gitmez. Bu istekte cihaz kimliğin ya da konumun yoktur. Anthropic bu metni model eğitiminde kullanmaz ve kendi kurallarına göre sınırlı bir süre saklar. Biz komut metnini saklamayız; yalnızca maliyet sınırı için cihaz başına günlük çağrı sayısını tutarız ve bu sayaç 90 gün sonra silinir.</li>
 </ul>
 
 <h2>4. Bildirimler (push)</h2>
@@ -59,13 +60,13 @@
 <p>Bu aktarımlar, hizmetin sunulması için gerekli olduğu ölçüde ve KVKK'nın 9. maddesine uygun olarak yapılır. Sesli komut ve bildirim özelliklerini kullanmadan da uygulamanın geri kalanını kullanabilirsin.</p>
 
 <h2>9. Hukuki sebep</h2>
-<p>Verilerin, istediğin özelliği sunmak (sözleşmenin ifası, KVKK m. 5/2-c) ve hizmetin güvenliğini sağlamak (meşru menfaat, KVKK m. 5/2-f) için işlenir. Konum, mikrofon ve bildirim izinlerini telefonunun ayarlarından istediğin zaman geri alabilirsin.</p>
+<p>Verilerin, istediğin özelliği sunmak (sözleşmenin ifası, KVKK m. 5/2-c), sesli komut metnini yapay zekâ servisine göndermek için açık rızana dayanarak ve hizmetin güvenliğini sağlamak (meşru menfaat, KVKK m. 5/2-f) için işlenir. Konum, mikrofon ve bildirim izinlerini telefonunun ayarlarından istediğin zaman geri alabilirsin.</p>
 
 <h2>10. Çocuklar</h2>
 <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir.</p>
 
 <h2>11. Hakların ve iletişim</h2>
-<p>KVKK'nın 11. maddesi ve GDPR kapsamındaki hakların (verilerinin işlenip işlenmediğini öğrenme, düzeltme, silme, itiraz vb.) için ya da verilerinin silinmesini istemek için <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a> adresine yazabilirsin. Uygulamayı silmek cihazındaki kimliği ve kayıtlı rotaları da siler.</p>
+<p>KVKK'nın 11. maddesi ve GDPR kapsamındaki hakların (verilerinin işlenip işlenmediğini öğrenme, düzeltme, silme, itiraz vb.) için ya da verilerinin silinmesini istemek için <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a> adresine yazabilirsin. Uygulamayı silmek kayıtlı rotalarını ve ayarlarını siler; iPhone'da anonim cihaz kimliği sistemin anahtar zincirinde kalabilir. Onun da silinmesini istersen, uygulamadaki takma adını belirterek bize yaz.</p>
 <p>Bu politika değişirse güncel hali bu sayfada yayınlanır.</p>
 <footer>© 2026 Rasul Sönmez · <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a></footer>
 </div>
