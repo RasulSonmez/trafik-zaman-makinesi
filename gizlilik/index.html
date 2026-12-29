@@ -11,13 +11,15 @@
 <div class="wrap">
 <header><img src="../icon.png" alt=""><span class="name">Trafist</span><a class="lang" href="../en/privacy/">English</a></header>
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 24 Aralık 2026</p>
+<p class="meta">Son güncelleme: 29 Aralık 2026</p>
 <p>Trafist (“uygulama”), İstanbul trafiğinin şu anki ve geçmişteki durumunu gösteren, ne zaman yola çıkmanın daha iyi olduğunu hesaplayan, yol tarifi veren ve sürücülerin sesli olarak haberleşmesini sağlayan bir uygulamadır. Bu sayfa 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metnidir; hangi verilerin işlendiğini, kime aktarıldığını ve ne kadar saklandığını açıklar. Veri sorumlusu: Rasul Sönmez (<a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a>).</p>
-<div class="card"><strong>Kısaca:</strong> Hesap, ad, e-posta ya da telefon numarası istemiyoruz. Reklam, reklam takibi ve üçüncü taraf analiz aracı yok. Konumun yalnızca bir özelliği kullandığında ve o özellik için sunucuya gider. Sesli bildirimler 30 dakika sonra silinir; sesli odalardaki konuşmalar kaydedilmez. Sesli komutların yalnızca yazıya dönmüş metni, gerekirse yapay zekâ servisine gider.</div>
+<div class="card"><strong>Kısaca:</strong> Hesap, ad, e-posta ya da telefon numarası istemiyoruz. Reklam, reklam takibi ve üçüncü taraf analiz aracı yok. Konumun yalnızca bir özelliği kullandığında ve o özellik için sunucuya gider. Sesli bildirimler 30 dakika sonra silinir (şikâyet edilenler incelenene kadar saklanır); sesli odalardaki konuşmalar kaydedilmez. Sesli komutların yalnızca yazıya dönmüş metni, gerekirse yapay zekâ servisine gider.</div>
 
 <h2>1. Anonim cihaz kimliği</h2>
 <p>Uygulama ilk açıldığında sunucumuz rastgele bir cihaz kimliği, bir erişim anahtarı ve “Gümüş Kirpi 82” gibi rastgele bir takma ad üretir. Bunlar sesli odalarda, sesli bildirimlerde ve kötüye kullanım önlemlerinde seni diğer kullanıcılardan ayırmak için kullanılır. Gerçek kimliğinle bağlantılı değildir. İstersen Ayarlar'dan kendi rumuzunu yazıp hazır avatarlardan birini seçebilirsin; bunlar sunucumuzda saklanır ve diğer kullanıcılara görünür. Gerçek adını yazman gerekmez, istediğin zaman silip verilen takma ada dönebilirsin.</p>
 <p><strong>Kurulum doğrulaması:</strong> Sahte uygulamaları ve botları engellemek için uygulama, kurulumun App Store ya da Google Play'den gelen gerçek bir uygulama olduğunu Apple App Attest veya Google Play Integrity ile doğrulayabilir. Bu sırada Apple/Google'a kişisel bilgi gönderilmez; sunucumuz yalnızca doğrulamanın sonucunu saklar.</p>
+
+<p><strong>Kullanım sayıları:</strong> Uygulamanın ne kadar kullanıldığını anlamak için uygulama; kaç kez açıldığını, ekranda ne kadar kaldığını, kaç yolculuk yapıldığını, bunların toplam süresini ve uygulama sürümünü sunucumuza bildirir. Hangi yollara ya da yerlere baktığın, nereye gittiğin bu bilgide yoktur. Cihaz başına günlük sayılar 90 gün sonra silinir; geriye yalnızca hiçbir cihazla bağlantısı olmayan günlük toplamlar kalır. Üçüncü taraf analiz aracı kullanılmaz.</p>
 
 <h2>2. Konum</h2>
 <ul>
@@ -35,7 +37,7 @@
 <h2>3. Mikrofon ve ses</h2>
 <ul>
 <li><strong>Sesli odalar:</strong> Konuşmacı olduğunda sesin, odadaki diğer kişilere canlı olarak iletilir (LiveKit altyapısı, kendi sunucumuzda). Konuşmalar kaydedilmez ve saklanmaz.</li>
-<li><strong>Sesli yol bildirimleri:</strong> Kaydettiğin kısa ses kaydı sunucumuza yüklenir ve 30 dakika boyunca yakındaki kullanıcılara dinletilir. Ses dosyası süre dolunca silinir; bildirim kaydı (konu, konum, süre) bir gün sonra tamamen silinir.</li>
+<li><strong>Sesli yol bildirimleri:</strong> Kaydettiğin kısa ses kaydı sunucumuza yüklenir. Yayınlanmadan önce kendi sunucumuzda otomatik olarak yazıya çevrilir ve uygunsuz sözler aranır; ses bu iş için başka bir şirkete gönderilmez. Sorun yoksa kayıt 30 dakika boyunca diğer kullanıcılara dinletilir; ses dosyası süre dolunca, bildirim kaydı (konu, konum, süre) bir gün sonra silinir. Şüpheli bulunan ya da şikâyet edilen kayıtlar yayından kalkar; ekibimiz inceleyip karar verene kadar, en fazla 30 gün saklanır.</li>
 <li><strong>Sesli komutlar:</strong> Mikrofon düğmesine bastığında konuşman, telefonunun işletim sisteminin konuşma tanıma özelliğiyle yazıya çevrilir. Bu işlem cihaza göre telefonda ya da Apple/Google sunucularında, onların gizlilik kurallarına göre yapılır. Ses kaydı bize gelmez; sunucumuza yalnızca yazıya dönmüş komut metni gider. Metni önce kendi kurallarımızla anlamaya çalışırız. Anlayamazsak ve sen izin verdiysen metin, komutun ne istediğini bulmak için Anthropic'in Claude yapay zekâ servisine gönderilir. Bu izin ilk komuttan önce sorulur ve Ayarlar'dan değiştirilebilir; izin vermezsen metin Anthropic'e gitmez. Bu istekte cihaz kimliğin ya da konumun yoktur. Anthropic bu metni model eğitiminde kullanmaz ve kendi kurallarına göre sınırlı bir süre saklar. Biz komut metnini saklamayız; yalnızca maliyet sınırı için cihaz başına günlük çağrı sayısını tutarız ve bu sayaç 90 gün sonra silinir.</li>
 </ul>
 
@@ -43,7 +45,9 @@
 <p>Bildirimleri açarsan telefonunun bildirim anahtarı (Apple APNs ya da Google Firebase Cloud Messaging), seçtiğin ilçeler, bildirim türleri ve dil tercihin sunucumuza kaydedilir. Bildirimler bu servisler aracılığıyla gönderilir. Bildirimleri kapattığında ya da anahtar geçersizleştiğinde bu kayıt silinir.</p>
 
 <h2>5. Topluluk güvenliği</h2>
-<p>Bir kullanıcıyı ya da bildirimi şikâyet ettiğinde şikâyet, anonim cihaz kimlikleriyle birlikte 90 gün saklanır. Çok şikâyet alan cihazlar geçici olarak susturulabilir. Hukuka aykırı içerik bildirimleri için de aynı mekanizmayı ya da e-posta adresimizi kullanabilirsin.</p>
+<p>Bir kullanıcıyı ya da bildirimi şikâyet ettiğinde şikâyet, anonim cihaz kimlikleriyle birlikte 90 gün saklanır. Şikâyetleri 24 saat içinde inceleriz; kuralları bozan cihazlar süreli ya da kalıcı olarak yasaklanabilir. Yasağın bitiş tarihi cihaz kimliğiyle birlikte saklanır. Hukuka aykırı içerik bildirimleri için de aynı mekanizmayı ya da e-posta adresimizi kullanabilirsin.</p>
+
+<p><strong>Destek mesajları:</strong> Ayarlar &gt; Yardım ve destek ekranından yazdığın mesaj, konusu, dilin, uygulama sürümün ve bizim yanıtımız anonim cihaz kimliğinle birlikte en fazla 1 yıl saklanır. Ad ya da e-posta istemeyiz; mesajına kişisel bilgi yazmamanı öneririz.</p>
 
 <h2>6. Trafik ve harita verisi</h2>
 <p>Haritada gösterilen trafik yoğunluğu, olaylar ve kamera listesi İstanbul Büyükşehir Belediyesi Ulaşım Yönetim Merkezi'nin herkese açık trafik verisinden gelir. Hava durumu Open-Meteo'dan alınır. Altlık harita © OpenStreetMap katkıda bulunanlar verisinden (ODbL lisansı) Protomaps ile üretilir ve kendi sunucumuzdan gelir. Bu veriler senin cihazından toplanmaz. Kamera görüntüsü açtığında telefonun görüntüyü doğrudan İBB sunucularından alır.</p>
@@ -61,10 +65,10 @@
 <p>Bu aktarımlar, hizmetin sunulması için gerekli olduğu ölçüde ve KVKK'nın 9. maddesine uygun olarak yapılır. Sesli komut ve bildirim özelliklerini kullanmadan da uygulamanın geri kalanını kullanabilirsin.</p>
 
 <h2>9. Hukuki sebep</h2>
-<p>Verilerin, istediğin özelliği sunmak (sözleşmenin ifası, KVKK m. 5/2-c), sesli komut metnini yapay zekâ servisine göndermek için açık rızana dayanarak ve hizmetin güvenliğini sağlamak (meşru menfaat, KVKK m. 5/2-f) için işlenir. Konum, mikrofon ve bildirim izinlerini telefonunun ayarlarından istediğin zaman geri alabilirsin.</p>
+<p>Verilerin, istediğin özelliği sunmak (sözleşmenin ifası, KVKK m. 5/2-c), sesli komut metnini yapay zekâ servisine göndermek için açık rızana dayanarak ve hizmetin güvenliğini sağlamak ve kullanımını ölçmek (meşru menfaat, KVKK m. 5/2-f) için işlenir. Konum, mikrofon ve bildirim izinlerini telefonunun ayarlarından istediğin zaman geri alabilirsin.</p>
 
 <h2>10. Çocuklar</h2>
-<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir.</p>
+<p>Uygulama 18 yaşından küçüklere yönelik değildir.</p>
 
 <h2>11. Hakların ve iletişim</h2>
 <p>KVKK'nın 11. maddesi ve GDPR kapsamındaki hakların (verilerinin işlenip işlenmediğini öğrenme, düzeltme, silme, itiraz vb.) için ya da verilerinin silinmesini istemek için <a href="mailto:rslabsdev@gmail.com">rslabsdev@gmail.com</a> adresine yazabilirsin. Uygulamayı silmek kayıtlı rotalarını ve ayarlarını siler; iPhone'da anonim cihaz kimliği sistemin anahtar zincirinde kalabilir. Onun da silinmesini istersen, uygulamadaki takma adını belirterek bize yaz.</p>
